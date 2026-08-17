@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Enrollment - E-Learning University</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ===== STICKY NAVBAR (z-index: 100) ===== -->
+  <nav class="navbar">
+    <div class="navbar__logo">E-Learn<span>U</span></div>
+    <ul class="navbar__links">
+      <li><a href="index.html">Catalog</a></li>
+      <li><a href="courses.html">Curriculum</a></li>
+      <li><a href="register.html" class="active">Enroll</a></li>
+    </ul>
+    <button class="navbar__toggle" aria-label="Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+  <ul class="navbar__dropdown">
+    <li><a href="index.html">Catalog</a></li>
+    <li><a href="courses.html">Curriculum</a></li>
+    <li><a href="register.html" class="active">Enroll</a></li>
+  </ul>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <h1>Student Enrollment</h1>
+    <p>Fill out the form below to enroll in your chosen course. Get started on your learning journey today.</p>
+  </section>
+
+  <!-- ===== REGISTRATION FORM ===== -->
+  <section class="section">
+    <div class="form-container">
+
+      <form id="registrationForm">
+
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" placeholder="Jhon Paul Gatpayad">
+          <p class="error-msg">Please enter your full name (at least 2 characters).</p>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="jhonpaulgatpayad@gmail.com">
+          <p class="error-msg">Please enter a valid email address.</p>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number (optional)</label>
+          <input type="tel" id="phone" placeholder="+63">
+        </div>
+
+        <div class="form-group">
+          <label for="course">Select Course</label>
+          <select id="course">
+            <option value="">-- Choose a course --</option>
+            <option value="webdev">Full-Stack Web Development</option>
+            <option value="datasci">Data Science &amp; Machine Learning</option>
+            <option value="uxui">UX/UI Design Fundamentals</option>
+            <option value="cyber">Cybersecurity Essentials</option>
+            <option value="cloud">Cloud Computing with AWS</option>
+            <option value="mobile">Mobile App Development</option>
+          </select>
+          <p class="error-msg">Please select a course.</p>
+        </div>
+
+        <div class="form-group">
+          <label for="experience">Experience Level</label>
+          <select id="experience">
+            <option value="beginner">Beginner</option>
+            <option value="intermediate">Intermediate</option>
+            <option value="advanced">Advanced</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Why do you want to enroll? (optional)</label>
+          <textarea id="message" placeholder="Tell us about your goals..."></textarea>
+        </div>
+
+        <div class="form-group">
+          <div class="form-check">
+            <input type="checkbox" id="terms">
+            <label for="terms">I agree to the <strong>Terms &amp; Conditions</strong></label>
+          </div>
+          <p class="error-msg">You must agree to the terms to enroll.</p>
+        </div>
+
+        <button type="submit" class="btn-submit">Submit Enrollment</button>
+
+      </form>
+
+      <!-- Success message -->
+      <div class="success-message">
+        <div class="checkmark">&#10003;</div>
+        <h2>Enrollment Submitted!</h2>
+        <p>Thank you for enrolling. You will receive a confirmation email shortly with your course details and next steps.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>&copy; 2026 E-Learn<span>U</span>. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

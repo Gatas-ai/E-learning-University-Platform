@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curriculum Details - E-Learning University</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ===== STICKY NAVBAR (z-index: 100) ===== -->
+  <nav class="navbar">
+    <div class="navbar__logo">E-Learn<span>U</span></div>
+    <ul class="navbar__links">
+      <li><a href="index.html">Catalog</a></li>
+      <li><a href="courses.html" class="active">Curriculum</a></li>
+      <li><a href="register.html">Enroll</a></li>
+    </ul>
+    <button class="navbar__toggle" aria-label="Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+  <ul class="navbar__dropdown">
+    <li><a href="index.html">Catalog</a></li>
+    <li><a href="courses.html" class="active">Curriculum</a></li>
+    <li><a href="register.html">Enroll</a></li>
+  </ul>
+
+  <!-- ===== COURSE HERO ===== -->
+  <section class="course-hero">
+    <h1>Full-Stack Web Development</h1>
+    <p>A comprehensive 12-week program covering front-end, back-end, and deployment technologies for modern web applications.</p>
+    <a href="register.html" class="course-hero__btn">Enroll Now</a>
+  </section>
+
+  <!-- ===== COURSE DETAILS ===== -->
+  <section class="section">
+    <div class="detail-grid">
+
+      <!-- Left column: curriculum + videos -->
+      <div>
+        <!-- Module list -->
+        <div class="detail-card" style="margin-bottom: 2rem;">
+          <h2>Curriculum</h2>
+          <div class="module-list">
+            <div class="module-item">
+              <div class="module-item__num">1</div>
+              <div class="module-item__text">
+                <h4>HTML &amp; CSS Foundations</h4>
+                <span>Week 1 &mdash; 4 lectures &bull; 6 hours</span>
+              </div>
+            </div>
+            <div class="module-item">
+              <div class="module-item__num">2</div>
+              <div class="module-item__text">
+                <h4>JavaScript Essentials</h4>
+                <span>Week 2-3 &mdash; 8 lectures &bull; 12 hours</span>
+              </div>
+            </div>
+            <div class="module-item">
+              <div class="module-item__num">3</div>
+              <div class="module-item__text">
+                <h4>React &amp; Component Architecture</h4>
+                <span>Week 4-6 &mdash; 12 lectures &bull; 18 hours</span>
+              </div>
+            </div>
+            <div class="module-item">
+              <div class="module-item__num">4</div>
+              <div class="module-item__text">
+                <h4>Node.js &amp; Express</h4>
+                <span>Week 7-9 &mdash; 12 lectures &bull; 18 hours</span>
+              </div>
+            </div>
+            <div class="module-item">
+              <div class="module-item__num">5</div>
+              <div class="module-item__text">
+                <h4>Databases &amp; MongoDB</h4>
+                <span>Week 10 &mdash; 4 lectures &bull; 6 hours</span>
+              </div>
+            </div>
+            <div class="module-item">
+              <div class="module-item__num">6</div>
+              <div class="module-item__text">
+                <h4>Deployment &amp; DevOps</h4>
+                <span>Week 11-12 &mdash; 8 lectures &bull; 12 hours</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Video previews -->
+        <div class="detail-card">
+          <h2>Video Previews</h2>
+          <div class="video-grid">
+
+            <div class="video-card" data-title="Introduction to HTML & CSS">
+              <div class="video-card__thumb">
+                <div class="video-card__play">&#9654;</div>
+              </div>
+              <div class="video-card__info">
+                <h4>Introduction to HTML &amp; CSS</h4>
+                <span>12:34</span>
+              </div>
+            </div>
+
+            <div class="video-card" data-title="JavaScript Fundamentals">
+              <div class="video-card__thumb">
+                <div class="video-card__play">&#9654;</div>
+              </div>
+              <div class="video-card__info">
+                <h4>JavaScript Fundamentals</h4>
+                <span>18:21</span>
+              </div>
+            </div>
+
+            <div class="video-card" data-title="Building React Components">
+              <div class="video-card__thumb">
+                <div class="video-card__play">&#9654;</div>
+              </div>
+              <div class="video-card__info">
+                <h4>Building React Components</h4>
+                <span>22:10</span>
+              </div>
+            </div>
+
+            <div class="video-card" data-title="REST APIs with Node.js">
+              <div class="video-card__thumb">
+                <div class="video-card__play">&#9654;</div>
+              </div>
+              <div class="video-card__info">
+                <h4>REST APIs with Node.js</h4>
+                <span>15:45</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Right column: sidebar -->
+      <div>
+        <!-- Instructor -->
+        <div class="detail-card" style="margin-bottom: 2rem;">
+          <h2>Instructor</h2>
+          <div class="instructor">
+            <div class="instructor__avatar">DR</div>
+            <div class="instructor__info">
+              <h4>Rhino D. Cartagena</h4>
+              <p>10+ years in full-stack development. Former lead engineer at TechCorp. Published author and conference speaker.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick facts -->
+        <div class="detail-card" style="margin-bottom: 2rem;">
+          <h2>Course Info</h2>
+          <ul style="font-size:0.95rem; color:#555; display:flex; flex-direction:column; gap:0.6rem;">
+            <li><strong>Duration:</strong> 12 Weeks</li>
+            <li><strong>Lectures:</strong> 48</li>
+            <li><strong>Level:</strong> Beginner to Intermediate</li>
+            <li><strong>Certificate:</strong> Yes, on completion</li>
+            <li><strong>Prerequisites:</strong> Basic computer literacy</li>
+          </ul>
+          <a href="register.html" class="course-hero__btn" style="display:block; text-align:center; margin-top:1.25rem;">Enroll Now</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== VIDEO MODAL (z-index: 1000) ===== -->
+  <div class="modal-overlay">
+    <div class="modal">
+      <div class="modal__header">
+        <h3>Video Preview</h3>
+        <button class="modal__close">&times;</button>
+      </div>
+      <div class="modal__body">
+        <p>Video player placeholder</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>&copy; 2026 E-Learn<span>U</span>. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

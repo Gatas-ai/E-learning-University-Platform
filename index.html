@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Learning University - Course Catalog</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ===== STICKY NAVBAR (z-index: 100) ===== -->
+  <nav class="navbar">
+    <div class="navbar__logo">E-Learn<span>U</span></div>
+    <ul class="navbar__links">
+      <li><a href="index.html" class="active">Catalog</a></li>
+      <li><a href="courses.html">Curriculum</a></li>
+      <li><a href="register.html">Enroll</a></li>
+    </ul>
+    <button class="navbar__toggle" aria-label="Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+  <ul class="navbar__dropdown">
+    <li><a href="index.html" class="active">Catalog</a></li>
+    <li><a href="courses.html">Curriculum</a></li>
+    <li><a href="register.html">Enroll</a></li>
+  </ul>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <h1>Course Catalog</h1>
+    <p>Explore our wide range of university-level courses and start your learning journey today.</p>
+  </section>
+
+  <!-- ===== COURSES ===== -->
+  <section class="section">
+    <h2 class="section__title">Available Courses</h2>
+    <p class="section__subtitle">Browse through our most popular programs</p>
+
+    <div class="course-grid">
+
+      <article class="course-card">
+        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&h=360&fit=crop" alt="Web Development" class="course-card__img">
+        <div class="course-card__body">
+          <span class="course-card__tag">Computer Science</span>
+          <h3 class="course-card__title">Full-Stack Web Development</h3>
+          <p class="course-card__desc">Master HTML, CSS, JavaScript, React, Node.js and build complete web applications from scratch.</p>
+          <div class="course-card__meta">
+            <span>12 Weeks &bull; 48 Lectures</span>
+            <a href="courses.html" class="course-card__btn">Details</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="course-card">
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=360&fit=crop" alt="Data Science" class="course-card__img">
+        <div class="course-card__body">
+          <span class="course-card__tag">Data Science</span>
+          <h3 class="course-card__title">Data Science &amp; Machine Learning</h3>
+          <p class="course-card__desc">Learn Python, statistical analysis, and build predictive models with scikit-learn and TensorFlow.</p>
+          <div class="course-card__meta">
+            <span>14 Weeks &bull; 56 Lectures</span>
+            <a href="courses.html" class="course-card__btn">Details</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="course-card">
+        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&h=360&fit=crop" alt="UX Design" class="course-card__img">
+        <div class="course-card__body">
+          <span class="course-card__tag">Design</span>
+          <h3 class="course-card__title">UX/UI Design Fundamentals</h3>
+          <p class="course-card__desc">Understand user-centered design principles, wireframing, prototyping, and usability testing.</p>
+          <div class="course-card__meta">
+            <span>10 Weeks &bull; 40 Lectures</span>
+            <a href="courses.html" class="course-card__btn">Details</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="course-card">
+        <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&h=360&fit=crop" alt="Cybersecurity" class="course-card__img">
+        <div class="course-card__body">
+          <span class="course-card__tag">Cybersecurity</span>
+          <h3 class="course-card__title">Cybersecurity Essentials</h3>
+          <p class="course-card__desc">Explore network security, ethical hacking, cryptography, and incident response strategies.</p>
+          <div class="course-card__meta">
+            <span>12 Weeks &bull; 48 Lectures</span>
+            <a href="courses.html" class="course-card__btn">Details</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="course-card">
+        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&h=360&fit=crop" alt="Cloud Computing" class="course-card__img">
+        <div class="course-card__body">
+          <span class="course-card__tag">Cloud</span>
+          <h3 class="course-card__title">Cloud Computing with AWS</h3>
+          <p class="course-card__desc">Deploy, manage, and scale applications on Amazon Web Services with hands-on labs and projects.</p>
+          <div class="course-card__meta">
+            <span>10 Weeks &bull; 40 Lectures</span>
+            <a href="courses.html" class="course-card__btn">Details</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="course-card">
+        <img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=600&h=360&fit=crop" alt="Mobile Development" class="course-card__img">
+        <div class="course-card__body">
+          <span class="course-card__tag">Mobile</span>
+          <h3 class="course-card__title">Mobile App Development</h3>
+          <p class="course-card__desc">Build native iOS and Android apps using React Native and deploy to the App Store and Play Store.</p>
+          <div class="course-card__meta">
+            <span>12 Weeks &bull; 48 Lectures</span>
+            <a href="courses.html" class="course-card__btn">Details</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>&copy; 2026 E-Learn<span>U</span>. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
